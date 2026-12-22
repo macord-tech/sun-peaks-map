@@ -160,7 +160,7 @@ def parse_weather(raw):
 
     temps = []
     for name in ("Top of the World", "Mid-mountain", "Top of Morrisey", "Valley"):
-        m = find(re.escape(name) + r" Elevation: ?([\d,]+) ?m " + num + r" ?°C", today, f"temperature at {name}")
+        m = find(re.escape(name) + r" Elevation: ?([\d,]+) ?m " + num + r" ?° ?C", today, f"temperature at {name}")
         temps.append([name, f"{m[1]} m", number(m[2])])
 
     winds = []
