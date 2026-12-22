@@ -1,0 +1,296 @@
+{
+ "updated": "2026-12-22T15:41-07:00",
+ "snowUpdated": "Dec 22, 3:33 pm",
+ "groomed": [
+  "5 Mile Lower",
+  "5 Mile Upper",
+  "Anticipation",
+  "Cahilty",
+  "Crystal Lane",
+  "East Village Ski Way",
+  "Gentle Giant",
+  "Home Run",
+  "Homesteader Lower",
+  "Homesteader Upper",
+  "Main Village",
+  "Mt. Morrisey Connector",
+  "Rambler",
+  "Sunbeam",
+  "The Sticks",
+  "Grand Return",
+  "Kia Ora",
+  "Lone Fir Centre",
+  "Lone Fir West",
+  "Round-A-Bout",
+  "Still Smokin'",
+  "Sun Downer Upper",
+  "Sundance Lower",
+  "Sundance Upper",
+  "The Other Way",
+  "Cariboo",
+  "Terrain Park - Base Camp",
+  "Terrain Park - Basic Training"
+ ],
+ "open": [
+  "Burfield Outrun",
+  "Cowabunga",
+  "Downtown",
+  "Orient Return",
+  "Back In Time",
+  "Blue Line",
+  "C.C. Riders",
+  "Cruiser Upper",
+  "Crystal Run",
+  "Distributor",
+  "Exhibition Upper",
+  "Fall Line",
+  "Gateway",
+  "Grannie Greene's",
+  "Harry's Run",
+  "I'Dunno",
+  "Last Chance",
+  "Long Draw",
+  "Lunch Time",
+  "Mid-Life Crisis",
+  "Munro Ridge Upper",
+  "Out Of The Woods",
+  "Saddle Up",
+  "Second Growth",
+  "Shiner",
+  "Showboat",
+  "Telly Gram",
+  "The Spine",
+  "Trans Canada",
+  "West Bushwacker",
+  "Westsyde",
+  "Whyte's Ride",
+  "Back Door",
+  "Black Line",
+  "Chief",
+  "Crystal Bowl",
+  "East Bushwacker",
+  "Easy Out",
+  "Father Tom's",
+  "Front Door",
+  "Gil's Area",
+  "Hat Trick",
+  "Headwalls",
+  "Highway 22",
+  "Highway 22A",
+  "Inner Gil's",
+  "Juniper Ridge",
+  "Little Headwalls",
+  "Main Face",
+  "Mid Mountain",
+  "Ralph's Reach",
+  "Rice Bowl",
+  "Rollers",
+  "Short Draw",
+  "Skunk",
+  "Spillway",
+  "Sting",
+  "Sunny Side",
+  "Toilet Bowl",
+  "White Rabbit",
+  "Chute Upper",
+  "Green Door",
+  "Kookamungas",
+  "Chillway Glades",
+  "Crystal Glades"
+ ],
+ "closed": [
+  "Connector",
+  "Home Instead",
+  "Moonbeam",
+  "Alley",
+  "Ausfahrt",
+  "Blazer",
+  "Ça M'a Fait Plaisir",
+  "Carpe Diem",
+  "Chikamichi",
+  "Chute Lower",
+  "Cruiser Lower",
+  "Cześć",
+  "Exhibition Lower",
+  "Fair Dinkum",
+  "Hasta La Vista",
+  "Hot Shot",
+  "Munro Ridge Lower",
+  "OSV",
+  "PV X-Course",
+  "Quick Shot",
+  "Runaway Lane",
+  "Shortcut",
+  "Sun Downer Lower",
+  "Sunrise",
+  "Three Bears Lower",
+  "Three Bears Upper",
+  "5th Avenue",
+  "Agitator",
+  "Bluff",
+  "Broadway",
+  "Coquihalla",
+  "Cover Shot",
+  "Intimidator",
+  "Lint Trap",
+  "Peak-A-Boo",
+  "Pink Flamingos",
+  "Roller Coaster",
+  "Spin Cycle",
+  "Tighten Yer Boots",
+  "Tumble Dry",
+  "Wringer",
+  "Challenger",
+  "Expo",
+  "Freddy's",
+  "In Tatters",
+  "Offset",
+  "Static Cling",
+  "7 Mile Road",
+  "Terrain Park - Drop Zone",
+  "Terrain Park - Flight School",
+  "Ralph's Reach Glades",
+  "Bushwacker Glades",
+  "Cruiser Glades",
+  "Bling Glades",
+  "Cariboo Glades",
+  "Coquihalla Glades",
+  "Cahilty Glades",
+  "Lonesome Fir Glades",
+  "Grannie Greene's Glades",
+  "Three Bears Glades",
+  "Bug Out Glades",
+  "Cześć Glades",
+  "Hasta La Vista Glades",
+  "Ca M'a Fait Plaisir Glades"
+ ],
+ "wx": {
+  "icon": "☀",
+  "summary": "Mainly sunny and cold",
+  "temps": [
+   [
+    "Top of the World",
+    "2,080 m",
+    -15
+   ],
+   [
+    "Mid-mountain",
+    "1,855 m",
+    -15
+   ],
+   [
+    "Top of Morrisey",
+    "1,675 m",
+    -11
+   ],
+   [
+    "Valley",
+    "1,255 m",
+    -9
+   ]
+  ],
+  "snow": [
+   [
+    "New*",
+    0
+   ],
+   [
+    "24 hr",
+    4
+   ],
+   [
+    "48 hr",
+    9
+   ],
+   [
+    "7 days",
+    19
+   ]
+  ],
+  "base": [
+   [
+    "Mid mountain",
+    79
+   ],
+   [
+    "Alpine",
+    90
+   ]
+  ],
+  "wind": [
+   [
+    "Top of the World",
+    "2,080 m",
+    "W",
+    11
+   ],
+   [
+    "Sunburst Express, Tower 18",
+    "1,715 m",
+    "WSW",
+    2
+   ],
+   [
+    "Morrisey Express, Tower 10",
+    "1,494 m",
+    "NE",
+    4
+   ]
+  ],
+  "periods": [
+   [
+    "Today",
+    "Early cloud clearing to mostly sun. W 5–10 km/h. High about −14°C, −8°C in the village."
+   ],
+   [
+    "Tonight",
+    "Clouding over. SW 10–15 km/h. Low about −18°C, −14°C in the village."
+   ],
+   [
+    "Wednesday",
+    "Cloudy, flurries in the afternoon. Southerly 15–25 km/h. High about −12°C, −7°C in the village."
+   ]
+  ],
+  "days": [
+   [
+    "tuesday",
+    "Morning cloud, then sun",
+    -18,
+    -14
+   ],
+   [
+    "tuesday night",
+    "Clouding over, cool",
+    -18,
+    -17
+   ],
+   [
+    "wednesday",
+    "Cloudy, p.m. flurries",
+    -17,
+    -12
+   ],
+   [
+    "thursday",
+    "Light snow at times",
+    -12,
+    -9
+   ],
+   [
+    "friday",
+    "Mostly cloudy, chance of flurries",
+    -11,
+    -9
+   ],
+   [
+    "saturday",
+    "Mixed skies, slight chance of flurries",
+    -13,
+    -9
+   ]
+  ],
+  "synopsis": "High pressure keeps today cold, bright and nearly calm. It weakens overnight, and the next Pacific system brings Wednesday afternoon flurries and stronger southerly alpine winds.",
+  "outlook": "Light snow most of Thursday, easing late, with brisk southerlies and milder air. Friday is mostly cloudy with possible flurries. Saturday clouds over and turns windier ahead of a strong system from the southwest.",
+  "note": ""
+ }
+}
