@@ -107,7 +107,7 @@ READ_TEXT = """() => {
 def find(pattern, text, what):
     m = re.search(pattern, text, re.I | re.S)
     if not m:
-        raise CheckFailed(f"Could not read {what}")
+        raise CheckFailed(f"Could not read {what} in: {text[:700]!r}")
     return m
 
 
