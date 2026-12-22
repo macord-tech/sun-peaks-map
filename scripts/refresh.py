@@ -1,4 +1,4 @@
-"""Refresh site/status.json from the Sun Peaks Resort website.
+"""Refresh status.json from the Sun Peaks Resort website.
 
 Nothing is written unless every check passes, so a failed run leaves the old
 data in place and the map shows its own "Out of date" warning.
@@ -16,7 +16,7 @@ from playwright.sync_api import sync_playwright
 BASE = os.environ.get("SUNPEAKS_BASE", "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams")
 TRAILS_URL = BASE + "/lifts-trail-status"
 WEATHER_URL = BASE + "/weather-snow-report"
-STATUS = Path(os.environ.get("STATUS_FILE", Path(__file__).parents[1] / "site" / "status.json"))
+STATUS = Path(os.environ.get("STATUS_FILE", Path(__file__).parents[1] / "status.json"))
 PACIFIC = timezone(timedelta(hours=-7))  # BC stays on UTC-7 all year since 2026
 DAY = r"(?:mon|tues|wednes|thurs|fri|satur|sun)day"
 
