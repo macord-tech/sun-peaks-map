@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T15:41-07:00",
- "snowUpdated": "Dec 22, 3:33 pm",
+ "updated": "2026-12-22T16:17-07:00",
+ "snowUpdated": "Dec 22, 4:07 pm",
  "groomed": [
   "5 Mile Lower",
   "5 Mile Upper",
@@ -149,24 +149,24 @@
   "7 Mile Road",
   "Terrain Park - Drop Zone",
   "Terrain Park - Flight School",
-  "Ralph's Reach Glades",
-  "Bushwacker Glades",
-  "Cruiser Glades",
   "Bling Glades",
+  "Bug Out Glades",
+  "Bushwacker Glades",
+  "Ca M'a Fait Plaisir Glades",
+  "Cahilty Glades",
   "Cariboo Glades",
   "Coquihalla Glades",
-  "Cahilty Glades",
-  "Lonesome Fir Glades",
-  "Grannie Greene's Glades",
-  "Three Bears Glades",
-  "Bug Out Glades",
+  "Cruiser Glades",
   "Cześć Glades",
+  "Grannie Greene's Glades",
   "Hasta La Vista Glades",
-  "Ca M'a Fait Plaisir Glades"
+  "Lonesome Fir Glades",
+  "Ralph's Reach Glades",
+  "Three Bears Glades"
  ],
  "wx": {
-  "icon": "☀",
-  "summary": "Mainly sunny and cold",
+  "icon": "⛅",
+  "summary": "Sun and cloud",
   "temps": [
    [
     "Top of the World",
@@ -181,12 +181,12 @@
    [
     "Top of Morrisey",
     "1,675 m",
-    -11
+    -12
    ],
    [
     "Valley",
     "1,255 m",
-    -9
+    -10
    ]
   ],
   "snow": [
@@ -222,75 +222,62 @@
     "Top of the World",
     "2,080 m",
     "W",
-    11
+    14
    ],
    [
     "Sunburst Express, Tower 18",
     "1,715 m",
-    "WSW",
-    2
+    "SSE",
+    5
    ],
    [
     "Morrisey Express, Tower 10",
     "1,494 m",
-    "NE",
-    4
+    "ENE",
+    5
    ]
   ],
-  "periods": [
-   [
-    "Today",
-    "Early cloud clearing to mostly sun. W 5–10 km/h. High about −14°C, −8°C in the village."
-   ],
-   [
-    "Tonight",
-    "Clouding over. SW 10–15 km/h. Low about −18°C, −14°C in the village."
-   ],
-   [
-    "Wednesday",
-    "Cloudy, flurries in the afternoon. Southerly 15–25 km/h. High about −12°C, −7°C in the village."
-   ]
-  ],
+  "periods": [],
   "days": [
    [
     "tuesday",
-    "Morning cloud, then sun",
+    "Sun and cloud",
     -18,
     -14
    ],
    [
     "tuesday night",
-    "Clouding over, cool",
+    "Cloudy",
     -18,
     -17
    ],
    [
     "wednesday",
-    "Cloudy, p.m. flurries",
+    "Cloudy, flurries",
     -17,
     -12
    ],
    [
     "thursday",
-    "Light snow at times",
+    "Light snow",
     -12,
     -9
    ],
    [
     "friday",
-    "Mostly cloudy, chance of flurries",
+    "Cloudy, chance of flurries",
     -11,
     -9
    ],
    [
     "saturday",
-    "Mixed skies, slight chance of flurries",
+    "Mixed skies, chance of flurries",
     -13,
     -9
    ]
   ],
-  "synopsis": "High pressure keeps today cold, bright and nearly calm. It weakens overnight, and the next Pacific system brings Wednesday afternoon flurries and stronger southerly alpine winds.",
-  "outlook": "Light snow most of Thursday, easing late, with brisk southerlies and milder air. Friday is mostly cloudy with possible flurries. Saturday clouds over and turns windier ahead of a strong system from the southwest.",
+  "synopsis": "",
+  "outlook": "",
   "note": ""
  }
 }
