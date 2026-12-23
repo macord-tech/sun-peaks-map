@@ -1,77 +1,88 @@
 {
- "updated": "2026-12-22T16:23-07:00",
- "snowUpdated": "Dec 22, 4:12 pm",
+ "updated": "2026-12-23T15:00-07:00",
+ "snowUpdated": "Dec 23, 2:52 pm",
  "groomed": [
   "5 Mile Lower",
   "5 Mile Upper",
   "Anticipation",
   "Cahilty",
-  "Crystal Lane",
+  "Cowabunga",
   "East Village Ski Way",
   "Gentle Giant",
   "Home Run",
   "Homesteader Lower",
   "Homesteader Upper",
-  "Main Village",
-  "Mt. Morrisey Connector",
   "Rambler",
   "Sunbeam",
   "The Sticks",
-  "Grand Return",
-  "Kia Ora",
-  "Lone Fir Centre",
-  "Lone Fir West",
-  "Round-A-Bout",
-  "Still Smokin'",
+  "Back In Time",
+  "Crystal Run",
+  "I'Dunno",
+  "Lunch Time",
+  "OSV",
+  "Showboat",
   "Sun Downer Upper",
   "Sundance Lower",
   "Sundance Upper",
   "The Other Way",
-  "Cariboo",
+  "Front Door",
+  "Spillway",
   "Terrain Park - Base Camp",
   "Terrain Park - Basic Training"
  ],
  "open": [
   "Burfield Outrun",
-  "Cowabunga",
+  "Connector",
+  "Crystal Lane",
   "Downtown",
+  "Main Village",
+  "Mt. Morrisey Connector",
   "Orient Return",
-  "Back In Time",
+  "Alley",
   "Blue Line",
   "C.C. Riders",
+  "Carpe Diem",
+  "Chute Lower",
   "Cruiser Upper",
-  "Crystal Run",
   "Distributor",
   "Exhibition Upper",
   "Fall Line",
   "Gateway",
+  "Grand Return",
   "Grannie Greene's",
   "Harry's Run",
-  "I'Dunno",
+  "Hot Shot",
+  "Kia Ora",
   "Last Chance",
+  "Lone Fir Centre",
+  "Lone Fir West",
   "Long Draw",
-  "Lunch Time",
   "Mid-Life Crisis",
   "Munro Ridge Upper",
   "Out Of The Woods",
+  "Quick Shot",
+  "Round-A-Bout",
   "Saddle Up",
   "Second Growth",
   "Shiner",
-  "Showboat",
+  "Shortcut",
+  "Still Smokin'",
   "Telly Gram",
   "The Spine",
+  "Three Bears Upper",
   "Trans Canada",
   "West Bushwacker",
   "Westsyde",
   "Whyte's Ride",
   "Back Door",
   "Black Line",
+  "Bluff",
+  "Cariboo",
   "Chief",
   "Crystal Bowl",
   "East Bushwacker",
   "Easy Out",
   "Father Tom's",
-  "Front Door",
   "Gil's Area",
   "Hat Trick",
   "Headwalls",
@@ -82,12 +93,13 @@
   "Little Headwalls",
   "Main Face",
   "Mid Mountain",
+  "Peak-A-Boo",
+  "Pink Flamingos",
   "Ralph's Reach",
   "Rice Bowl",
   "Rollers",
   "Short Draw",
   "Skunk",
-  "Spillway",
   "Sting",
   "Sunny Side",
   "Toilet Bowl",
@@ -95,46 +107,37 @@
   "Chute Upper",
   "Green Door",
   "Kookamungas",
+  "Offset",
   "Chillway Glades",
-  "Crystal Glades"
+  "Crystal Glades",
+  "Lonesome Fir Glades",
+  "Ralph's Reach Glades"
  ],
  "closed": [
-  "Connector",
   "Home Instead",
   "Moonbeam",
-  "Alley",
   "Ausfahrt",
   "Blazer",
   "Ça M'a Fait Plaisir",
-  "Carpe Diem",
   "Chikamichi",
-  "Chute Lower",
   "Cruiser Lower",
   "Cześć",
   "Exhibition Lower",
   "Fair Dinkum",
   "Hasta La Vista",
-  "Hot Shot",
   "Munro Ridge Lower",
-  "OSV",
   "PV X-Course",
-  "Quick Shot",
   "Runaway Lane",
-  "Shortcut",
   "Sun Downer Lower",
   "Sunrise",
   "Three Bears Lower",
-  "Three Bears Upper",
   "5th Avenue",
   "Agitator",
-  "Bluff",
   "Broadway",
   "Coquihalla",
   "Cover Shot",
   "Intimidator",
   "Lint Trap",
-  "Peak-A-Boo",
-  "Pink Flamingos",
   "Roller Coaster",
   "Spin Cycle",
   "Tighten Yer Boots",
@@ -144,7 +147,6 @@
   "Expo",
   "Freddy's",
   "In Tatters",
-  "Offset",
   "Static Cling",
   "7 Mile Road",
   "Terrain Park - Drop Zone",
@@ -160,33 +162,31 @@
   "Cześć Glades",
   "Grannie Greene's Glades",
   "Hasta La Vista Glades",
-  "Lonesome Fir Glades",
-  "Ralph's Reach Glades",
   "Three Bears Glades"
  ],
  "wx": {
-  "icon": "⛅",
-  "summary": "Sun and cloud",
+  "icon": "🌨",
+  "summary": "Cloudy, light snow",
   "temps": [
    [
     "Top of the World",
     "2,080 m",
-    -15
+    -10
    ],
    [
     "Mid-mountain",
     "1,855 m",
-    -15
+    -10
    ],
    [
     "Top of Morrisey",
     "1,675 m",
-    -12
+    -11
    ],
    [
     "Valley",
     "1,255 m",
-    -10
+    -9
    ]
   ],
   "snow": [
@@ -196,70 +196,64 @@
    ],
    [
     "24 hr",
-    4
+    0
    ],
    [
     "48 hr",
-    9
+    0
    ],
    [
     "7 days",
-    19
+    14
    ]
   ],
   "base": [
    [
     "Mid mountain",
-    79
+    78
    ],
    [
     "Alpine",
-    90
+    88
    ]
   ],
   "wind": [
    [
     "Top of the World",
     "2,080 m",
-    "W",
-    11
+    "S",
+    19
    ],
    [
     "Sunburst Express, Tower 18",
     "1,715 m",
-    "SSE",
-    5
+    "SSW",
+    2
    ],
    [
     "Morrisey Express, Tower 10",
     "1,494 m",
-    "ENE",
-    5
+    "NE",
+    4
    ]
   ],
   "periods": [],
   "days": [
    [
-    "tuesday",
-    "Sun and cloud",
-    -18,
-    -14
-   ],
-   [
-    "tuesday night",
-    "Cloudy",
-    -18,
-    -17
+    "wednesday",
+    "Cloudy, light snow",
+    -15,
+    -12
    ],
    [
     "wednesday",
-    "Cloudy, flurries",
-    -17,
+    "Snow",
+    -12,
     -12
    ],
    [
     "thursday",
-    "Light snow",
+    "Snow",
     -12,
     -9
    ],
@@ -267,13 +261,19 @@
     "friday",
     "Cloudy, chance of flurries",
     -11,
-    -9
+    -8
    ],
    [
     "saturday",
-    "Mixed skies, chance of flurries",
-    -13,
+    "Cloudy, chance of flurries",
+    -12,
     -9
+   ],
+   [
+    "sunday",
+    "Sun and cloud",
+    -10,
+    -8
    ]
   ],
   "synopsis": "",
