@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T15:00-07:00",
- "snowUpdated": "Dec 23, 2:52 pm",
+ "updated": "2026-12-23T16:34-07:00",
+ "snowUpdated": "Dec 23, 4:22 pm",
  "groomed": [
   "5 Mile Lower",
   "5 Mile Upper",
@@ -171,7 +171,7 @@
    [
     "Top of the World",
     "2,080 m",
-    -10
+    -9
    ],
    [
     "Mid-mountain",
@@ -181,12 +181,12 @@
    [
     "Top of Morrisey",
     "1,675 m",
-    -11
+    -12
    ],
    [
     "Valley",
     "1,255 m",
-    -9
+    -10
    ]
   ],
   "snow": [
@@ -210,11 +210,11 @@
   "base": [
    [
     "Mid mountain",
-    78
+    80
    ],
    [
     "Alpine",
-    88
+    90
    ]
   ],
   "wind": [
@@ -222,19 +222,19 @@
     "Top of the World",
     "2,080 m",
     "S",
-    19
+    27
    ],
    [
     "Sunburst Express, Tower 18",
     "1,715 m",
-    "SSW",
+    "W",
     2
    ],
    [
     "Morrisey Express, Tower 10",
     "1,494 m",
     "NE",
-    4
+    5
    ]
   ],
   "periods": [],
