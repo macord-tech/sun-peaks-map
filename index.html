@@ -88,6 +88,15 @@ svg.h-groomed [data-st=groomed],svg.h-open [data-st=open],svg.h-closed [data-st=
 .fc .d b{font-size:13px;text-transform:capitalize}.fc .d p{font-size:12px;margin:4px 0 6px;color:#334}
 .fc .d .t{font-size:13px;font-weight:700}.fc .d .t span{color:#2a6fd6}
 .txt{font-size:14px;line-height:1.5;margin:0 0 8px}
+h1,.sub{padding-right:112px}
+#updb{position:absolute;right:12px;top:10px;min-height:40px;box-shadow:0 3px 12px #0006}
+#updb:disabled{opacity:.75}
+#updbody{overflow:auto;padding:4px 16px 28px;font-size:14px;line-height:1.5}
+#updbody ol{margin:0 0 12px;padding-left:20px}#updbody li{margin-bottom:6px}
+#updbody input{width:100%;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid #d5dbe3;margin-bottom:8px}
+#updbody .go{border:0;border-radius:10px;background:#2a6fd6;color:#fff;font:600 15px inherit;font-family:inherit;min-height:44px;padding:0 16px;cursor:pointer}
+#updbody .forget{border:0;background:none;color:#a31515;font:inherit;font-size:13px;padding:10px 0;cursor:pointer;text-decoration:underline}
+#updmsg{margin:0 0 12px}#updmsg.bad{color:#a31515;font-weight:600}
 .note{font-size:12px;color:#8a5a00;background:#fff6db;border-radius:10px;padding:8px 10px;margin-top:10px}
 </style></head><body>
 <div id="stage"><svg id="svg" xmlns="http://www.w3.org/2000/svg"><defs>
@@ -98,18 +107,80 @@ svg.h-groomed [data-st=groomed],svg.h-open [data-st=open],svg.h-closed [data-st=
 <header>
 <h1>Sun Peaks · Trail Status</h1>
 <div class="sub" id="sub">Loading trail status…</div>
+<button class="tl" id="updb">↻ Update</button>
 <div id="pane"><div class="pl">Show</div><div class="seg" id="seg"></div><div class="tools"><button class="tl wxb" id="wxbtn">Weather</button><button class="tl" id="camb">📷 Cams</button><button class="tl" id="fadeb">Fade</button><button class="tl" id="listbtn">List</button></div></div>
 </header>
 <div id="zoom"><button id="zi">+</button><button id="zo">−</button><button id="zf" style="font-size:15px">⤢</button></div>
 <div id="tip"></div>
 <div id="wx" class="sheet2"><div class="hd"><div><b style="font-size:17px">Weather &amp; snow report</b><div class="wsub" id="snowup"></div></div><button class="x" id="wxclose">Done</button></div><div id="wxbody"></div></div>
 <div id="cams" class="sheet2"><div class="hd"><div><b style="font-size:17px" id="camt">Webcams</b><div class="wsub">Live images open on the Sun Peaks site</div></div><button class="x" id="camclose">Done</button></div><div id="cambody"></div></div>
+<div id="upd" class="sheet2"><div class="hd"><div><b style="font-size:17px">Update trail status</b><div class="wsub">Reads the Sun Peaks site again. Takes a minute or two.</div></div><button class="x" id="updclose">Done</button></div><div id="updbody">
+<p id="updmsg" role="status"></p>
+<form id="updform">
+<p>Only the map's owner can start an update. One-time setup on this device:</p>
+<ol><li><a href="https://github.com/settings/personal-access-tokens/new?name=Sun+Peaks+map+update&amp;description=Update+button+on+the+trail+map&amp;expires_in=365&amp;actions=write" target="_blank" rel="noopener">Create a GitHub key ↗</a></li>
+<li>Under Repository access, choose <b>Only select repositories</b>, then <b>sun-peaks-map</b>.</li>
+<li>Under Permissions, check that <b>Actions</b> is set to <b>Read and write</b>.</li>
+<li>Generate the key, copy it and paste it here.</li></ol>
+<input id="updkey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…" aria-label="GitHub key">
+<button class="go">Save and update</button>
+<p class="wsub">The key stays in this browser and is sent only to GitHub.</p>
+</form>
+<button class="forget" id="updforget">Remove the key from this device</button>
+</div></div>
+<script>
+// Update button: starts the refresh workflow on GitHub, waits for it, then reloads with the new data.
+{
+const API='https://api.github.com/repos/macord-tech/sun-peaks-map/actions/workflows/refresh.yml';
+const KEY='sp-gh-key',$=i=>document.getElementById(i),btn=$('updb'),wait=ms=>new Promise(r=>setTimeout(r,ms));
+let mem=null,busy=false;
+const getKey=()=>{try{return localStorage.getItem(KEY)||mem}catch(e){return mem}};
+const setKey=k=>{mem=k;try{k?localStorage.setItem(KEY,k):localStorage.removeItem(KEY)}catch(e){}};
+const say=(t,bad)=>{$('updmsg').textContent=t;$('updmsg').classList.toggle('bad',!!bad)};
+const show=()=>{const k=!!getKey();$('updform').hidden=k;$('updforget').hidden=!k||busy;
+ ['sheet','wx','cams'].forEach(i=>$(i).classList.remove('open'));$('upd').classList.add('open')};
+const gh=(path,opt={})=>fetch(API+path,{cache:'no-store',...opt,headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+getKey()}});
+const fail=(t,resetKey)=>{const e=new Error(t);e.shown=true;e.resetKey=resetKey;return e};
+const check=r=>{if(r.ok)return r;
+ if(r.status===401)throw fail('GitHub did not accept the key. It may have expired. Create a new one below.',true);
+ if(r.status===403||r.status===404)throw fail('The key cannot start updates. It needs the sun-peaks-map repository and Actions set to Read and write.',true);
+ throw fail('GitHub could not start the update (error '+r.status+'). Try again in a few minutes.')};
+const stamp=async()=>{const r=await fetch('status.json?t='+Date.now(),{cache:'no-store'});return r.ok?(await r.json()).updated:null};
+const latest=async()=>{const r=check(await gh('/runs?event=workflow_dispatch&per_page=1'));return(await r.json()).workflow_runs[0]};
+async function update(){
+ if(busy)return;busy=true;btn.disabled=true;btn.textContent='Updating…';say('Starting the update…');$('updforget').hidden=true;
+ try{
+  const before=await stamp().catch(()=>null),prev=(await latest())?.id||0;
+  check(await gh('/dispatches',{method:'POST',body:JSON.stringify({ref:'main'})}));
+  say('GitHub is reading the Sun Peaks site. You can close this panel, but keep the map open.');
+  let done=false;
+  for(const end=Date.now()+12*60e3;Date.now()<end&&!done;){
+   await wait(5000);let run;
+   try{run=await latest()}catch(e){if(e.resetKey)throw e;continue}
+   if(!run||run.id<=prev||run.status!=='completed')continue;
+   if(run.conclusion!=='success')throw fail('The update did not finish, so the old data is still showing. The Sun Peaks site may be down or changed.');
+   done=true}
+  if(!done)throw fail('This is taking longer than usual. Reload the map in a few minutes.');
+  say('Loading the new data…');
+  for(let i=0;i<24;i++){const now=await stamp().catch(()=>null);if(now&&now!==before){location.reload();return}await wait(5000)}
+  throw fail('The update finished, but the new data has not appeared yet. Reload the map in a few minutes.');
+ }catch(e){if(e.resetKey)setKey(null);busy=false;say(e.shown?e.message:'Could not reach GitHub. Check your connection and try again.',true);show()}
+ busy=false;btn.disabled=false;btn.textContent='↻ Update';
+}
+btn.onclick=()=>{if(getKey()){update();show()}else{say('');show()}};
+$('updform').onsubmit=e=>{e.preventDefault();const k=$('updkey').value.trim();if(!k)return;
+ if(!/^[\x21-\x7e]+$/.test(k)){say('That does not look like a GitHub key. Copy it again.',true);return}
+ $('updkey').value='';setKey(k);update();show()};
+$('updforget').onclick=()=>{setKey(null);say('Key removed from this device.');show()};
+$('updclose').onclick=()=>$('upd').classList.remove('open');
+}
+</script>
 <div id="sheet"><div class="hd"><input id="q" placeholder="Search trails…"><button class="x" id="close">Done</button></div><div id="items"></div></div>
 <script>
 (async()=>{
 // Trail status + weather live in status.json; scheduled refreshes replace only that file.
 const sub=document.getElementById('sub');let S;
-try{const r=await fetch('status.json',{cache:'no-store'});if(!r.ok)throw 0;S=await r.json()}catch(e){sub.textContent='Could not load trail status. Reload to try again.';return}
+try{const r=await fetch('status.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw 0;S=await r.json()}catch(e){sub.textContent='Could not load trail status. Reload to try again.';return}
 const esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 {const d=new Date(S.updated),old=(Date.now()-d)/36e5>20;
  sub.textContent=(old?'⚠ Out of date: last updated ':'Updated ')+d.toLocaleString('en-CA',{timeZone:'Etc/GMT+7',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})+' PT · tap a trail for details';

@@ -14,6 +14,12 @@ occasionally skip one. To change the times, edit the two `cron` lines in
 GitHub can switch off schedules after 60 days without repo activity, which may happen over the summer.
 Check the Actions tab each November and re-enable the workflow if asked.
 
+## Update button
+
+The map's Update button starts a refresh right away. It needs a GitHub key, entered once per device:
+a fine-grained personal access token for this repository only, with Actions set to Read and write.
+The key is kept in that browser and is never stored in this repository. When it expires, the map asks for a new one.
+
 ## When a refresh fails
 
 The old data stays, the run shows red in the Actions tab, and the map turns its "Updated" line amber
