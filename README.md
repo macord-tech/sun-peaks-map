@@ -7,7 +7,7 @@ Open the map: https://macord-tech.github.io/sun-peaks-map/
 
 ## Schedule
 
-5:50 am and 11:50 am Pacific, November to April. GitHub can start scheduled runs late or
+7:30 am and 11:50 am Pacific, November to April. GitHub can start scheduled runs late or
 occasionally skip one. To change the times, edit the two `cron` lines in
 `.github/workflows/refresh.yml`. They are in UTC, which is Pacific plus 7 hours all year.
 

@@ -2,9 +2,9 @@ name: Refresh and publish map
 
 on:
   schedule:
-    # Times are UTC. BC is UTC-7 all year, so these are 5:50 am and 11:50 am Pacific.
+    # Times are UTC. BC is UTC-7 all year, so these are 7:30 am and 11:50 am Pacific.
     # November to April only.
-    - cron: "50 12 * 1-4,11,12 *"
+    - cron: "30 14 * 1-4,11,12 *"
     - cron: "50 18 * 1-4,11,12 *"
   workflow_dispatch:   # adds a "Run workflow" button
   push:
