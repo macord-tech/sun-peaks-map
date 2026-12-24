@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T13:08-07:00",
- "snowUpdated": "Dec 24, 12:50 pm",
+ "updated": "2026-12-24T16:18-07:00",
+ "snowUpdated": "Dec 24, 2:56 pm",
  "groomed": [
   "5 Mile Lower",
   "5 Mile Upper",
@@ -44,6 +44,7 @@
   "Alley",
   "Ausfahrt",
   "Back In Time",
+  "Blazer",
   "Blue Line",
   "Carpe Diem",
   "Cruiser Upper",
@@ -121,7 +122,6 @@
  "closed": [
   "Home Instead",
   "Moonbeam",
-  "Blazer",
   "Ça M'a Fait Plaisir",
   "Cruiser Lower",
   "Cześć",
@@ -171,50 +171,50 @@
    [
     "Top of the World",
     "2,080 m",
-    -7
+    -6
    ],
    [
     "Mid-mountain",
     "1,855 m",
-    -7
+    -6
    ],
    [
     "Top of Morrisey",
     "1,675 m",
-    -7
+    -5
    ],
    [
     "Valley",
     "1,255 m",
-    -5
+    -4
    ]
   ],
   "snow": [
    [
     "New*",
-    4
+    6
    ],
    [
     "24 hr",
-    4
+    6
    ],
    [
     "48 hr",
-    4
+    6
    ],
    [
     "7 days",
-    16
+    17
    ]
   ],
   "base": [
    [
     "Mid mountain",
-    82
+    83
    ],
    [
     "Alpine",
-    91
+    92
    ]
   ],
   "wind": [
@@ -222,19 +222,19 @@
     "Top of the World",
     "2,080 m",
     "SSW",
-    5
+    4
    ],
    [
     "Sunburst Express, Tower 18",
     "1,715 m",
-    "SSE",
-    3
+    "W",
+    1
    ],
    [
     "Morrisey Express, Tower 10",
     "1,494 m",
-    "E",
-    0
+    "ENE",
+    2
    ]
   ],
   "periods": [],
