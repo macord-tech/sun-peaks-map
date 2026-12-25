@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T13:00-07:00",
- "snowUpdated": "Dec 25, 12:53 pm",
+ "updated": "2026-12-25T16:17-07:00",
+ "snowUpdated": "Dec 25, 4:07 pm",
  "groomed": [
   "5 Mile Lower",
   "5 Mile Upper",
@@ -171,7 +171,7 @@
    [
     "Top of the World",
     "2,080 m",
-    -6
+    -7
    ],
    [
     "Mid-mountain",
@@ -181,7 +181,7 @@
    [
     "Top of Morrisey",
     "1,675 m",
-    -4
+    -5
    ],
    [
     "Valley",
@@ -196,11 +196,11 @@
    ],
    [
     "24 hr",
-    2
+    0
    ],
    [
     "48 hr",
-    6
+    5
    ],
    [
     "7 days",
@@ -221,20 +221,20 @@
    [
     "Top of the World",
     "2,080 m",
-    "S",
-    10
+    "SSW",
+    9
    ],
    [
     "Sunburst Express, Tower 18",
     "1,715 m",
-    "SE",
-    4
+    "SSE",
+    6
    ],
    [
     "Morrisey Express, Tower 10",
     "1,494 m",
     "E",
-    0
+    1
    ]
   ],
   "periods": [],
