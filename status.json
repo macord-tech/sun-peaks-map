@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T16:18-07:00",
- "snowUpdated": "Dec 24, 2:56 pm",
+ "updated": "2026-12-25T13:00-07:00",
+ "snowUpdated": "Dec 25, 12:53 pm",
  "groomed": [
   "5 Mile Lower",
   "5 Mile Upper",
@@ -9,8 +9,8 @@
   "Cowabunga",
   "Crystal Lane",
   "Downtown",
+  "East Village Ski Way",
   "Gentle Giant",
-  "Home Run",
   "Homesteader Lower",
   "Homesteader Upper",
   "Main Village",
@@ -18,71 +18,73 @@
   "Rambler",
   "Sunbeam",
   "The Sticks",
-  "C.C. Riders",
-  "Chikamichi",
+  "Alley",
+  "Blue Line",
+  "Carpe Diem",
   "Chute Lower",
   "Grannie Greene's",
+  "I'Dunno",
   "Kia Ora",
+  "Lone Fir West",
+  "Lunch Time",
   "OSV",
-  "Out Of The Woods",
   "Round-A-Bout",
-  "Second Growth",
-  "Showboat",
+  "Shiner",
+  "Shortcut",
+  "Still Smokin'",
   "Sun Downer Upper",
   "Sundance Lower",
   "Sundance Upper",
-  "Telly Gram",
-  "Sting",
+  "Westsyde",
+  "Cariboo",
   "Terrain Park - Base Camp",
   "Terrain Park - Basic Training"
  ],
  "open": [
   "Burfield Outrun",
   "Connector",
-  "East Village Ski Way",
+  "Home Run",
   "Mt. Morrisey Connector",
-  "Alley",
   "Ausfahrt",
   "Back In Time",
   "Blazer",
-  "Blue Line",
-  "Carpe Diem",
+  "C.C. Riders",
+  "Ça M'a Fait Plaisir",
+  "Chikamichi",
+  "Cruiser Lower",
   "Cruiser Upper",
   "Crystal Run",
   "Distributor",
+  "Exhibition Lower",
   "Exhibition Upper",
   "Fall Line",
   "Gateway",
   "Grand Return",
   "Harry's Run",
   "Hot Shot",
-  "I'Dunno",
   "Last Chance",
   "Lone Fir Centre",
-  "Lone Fir West",
   "Long Draw",
-  "Lunch Time",
   "Mid-Life Crisis",
   "Munro Ridge Upper",
+  "Out Of The Woods",
   "Quick Shot",
   "Saddle Up",
-  "Shiner",
-  "Shortcut",
-  "Still Smokin'",
+  "Second Growth",
+  "Showboat",
   "Sun Downer Lower",
   "Sunrise",
+  "Telly Gram",
   "The Other Way",
   "The Spine",
   "Three Bears Upper",
   "Trans Canada",
   "West Bushwacker",
-  "Westsyde",
   "Whyte's Ride",
   "Back Door",
   "Black Line",
   "Bluff",
   "Broadway",
-  "Cariboo",
   "Chief",
   "Crystal Bowl",
   "East Bushwacker",
@@ -107,6 +109,7 @@
   "Short Draw",
   "Skunk",
   "Spillway",
+  "Sting",
   "Sunny Side",
   "Toilet Bowl",
   "White Rabbit",
@@ -114,6 +117,7 @@
   "Green Door",
   "Kookamungas",
   "Offset",
+  "Terrain Park - Flight School",
   "Chillway Glades",
   "Crystal Glades",
   "Lonesome Fir Glades",
@@ -122,10 +126,7 @@
  "closed": [
   "Home Instead",
   "Moonbeam",
-  "Ça M'a Fait Plaisir",
-  "Cruiser Lower",
   "Cześć",
-  "Exhibition Lower",
   "Fair Dinkum",
   "Hasta La Vista",
   "Munro Ridge Lower",
@@ -150,7 +151,6 @@
   "Static Cling",
   "7 Mile Road",
   "Terrain Park - Drop Zone",
-  "Terrain Park - Flight School",
   "Bling Glades",
   "Bug Out Glades",
   "Bushwacker Glades",
@@ -165,8 +165,8 @@
   "Three Bears Glades"
  ],
  "wx": {
-  "icon": "🌨",
-  "summary": "Snow",
+  "icon": "☁",
+  "summary": "Cloudy, chance of flurries",
   "temps": [
    [
     "Top of the World",
@@ -181,22 +181,22 @@
    [
     "Top of Morrisey",
     "1,675 m",
-    -5
+    -4
    ],
    [
     "Valley",
     "1,255 m",
-    -4
+    -2
    ]
   ],
   "snow": [
    [
     "New*",
-    6
+    0
    ],
    [
     "24 hr",
-    6
+    2
    ],
    [
     "48 hr",
@@ -204,76 +204,76 @@
    ],
    [
     "7 days",
-    17
+    13
    ]
   ],
   "base": [
    [
     "Mid mountain",
-    83
+    82
    ],
    [
     "Alpine",
-    92
+    91
    ]
   ],
   "wind": [
    [
     "Top of the World",
     "2,080 m",
-    "SSW",
-    4
+    "S",
+    10
    ],
    [
     "Sunburst Express, Tower 18",
     "1,715 m",
-    "W",
-    1
+    "SE",
+    4
    ],
    [
     "Morrisey Express, Tower 10",
     "1,494 m",
-    "ENE",
-    2
+    "E",
+    0
    ]
   ],
   "periods": [],
   "days": [
    [
-    "thursday",
-    "Snow",
-    -9,
-    -7
-   ],
-   [
-    "thursday night",
-    "Cloudy, chance of flurries",
-    -7,
-    -7
-   ],
-   [
     "friday",
     "Cloudy, chance of flurries",
     -7,
-    -6
+    -5
+   ],
+   [
+    "friday night",
+    "Cloudy, chance of flurries",
+    -7,
+    -5
    ],
    [
     "saturday",
-    "Cloudy, chance of flurries",
-    -9,
+    "Cloudy, light snow",
+    -7,
     -6
    ],
    [
     "sunday",
     "Sun and cloud",
-    -10,
-    -6
+    -9,
+    -5
    ],
    [
     "monday",
+    "Cloudy",
+    -7,
+    -4
+   ],
+   [
+    "tuesday",
     "Sun and cloud",
-    -9,
-    -5
+    -8,
+    -4
    ]
   ],
   "synopsis": "",
