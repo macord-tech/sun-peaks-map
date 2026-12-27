@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T12:00-07:00",
- "snowUpdated": "Dec 27, 10:40 am",
+ "updated": "2026-12-27T15:42-07:00",
+ "snowUpdated": "Dec 27, 2:04 pm",
  "groomed": [
   "5 Mile Lower",
   "5 Mile Upper",
@@ -123,6 +123,7 @@
   "Green Door",
   "Kookamungas",
   "Offset",
+  "Terrain Park - Flight School",
   "Chillway Glades",
   "Crystal Glades",
   "Lonesome Fir Glades",
@@ -150,7 +151,6 @@
   "Static Cling",
   "7 Mile Road",
   "Terrain Park - Drop Zone",
-  "Terrain Park - Flight School",
   "Bling Glades",
   "Bug Out Glades",
   "Bushwacker Glades",
@@ -171,7 +171,7 @@
    [
     "Top of the World",
     "2,080 m",
-    -7
+    -6
    ],
    [
     "Mid-mountain",
@@ -181,12 +181,12 @@
    [
     "Top of Morrisey",
     "1,675 m",
-    -6
+    -4
    ],
    [
     "Valley",
     "1,255 m",
-    -5
+    -1
    ]
   ],
   "snow": [
@@ -196,7 +196,7 @@
    ],
    [
     "24 hr",
-    1
+    0
    ],
    [
     "48 hr",
@@ -221,20 +221,20 @@
    [
     "Top of the World",
     "2,080 m",
-    "SSW",
-    10
+    "S",
+    17
    ],
    [
     "Sunburst Express, Tower 18",
     "1,715 m",
-    "SSW",
-    3
+    "SSE",
+    8
    ],
    [
     "Morrisey Express, Tower 10",
     "1,494 m",
     "E",
-    4
+    0
    ]
   ],
   "periods": [],
