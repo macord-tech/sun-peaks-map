@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-27T15:42-07:00",
- "snowUpdated": "Dec 27, 2:04 pm",
- "groomed": [
+ "updated": "2026-12-28T16:54-07:00",
+ "snowUpdated": "Dec 28, 4:05 pm",
+ "groomed": [],
+ "open": [
   "5 Mile Lower",
   "5 Mile Upper",
   "Anticipation",
@@ -23,35 +24,18 @@
   "Rambler",
   "Sunbeam",
   "The Sticks",
-  "Blazer",
-  "Carpe Diem",
-  "Cruiser Lower",
-  "Cruiser Upper",
-  "Grannie Greene's",
-  "I'Dunno",
-  "Kia Ora",
-  "Lone Fir West",
-  "Mid-Life Crisis",
-  "Munro Ridge Upper",
-  "OSV",
-  "Out Of The Woods",
-  "Round-A-Bout",
-  "Showboat",
-  "Sun Downer Upper",
-  "Sundance Lower",
-  "Sundance Upper",
-  "Terrain Park - Base Camp",
-  "Terrain Park - Basic Training"
- ],
- "open": [
   "Alley",
   "Ausfahrt",
   "Back In Time",
+  "Blazer",
   "Blue Line",
   "C.C. Riders",
   "Ça M'a Fait Plaisir",
+  "Carpe Diem",
   "Chikamichi",
   "Chute Lower",
+  "Cruiser Lower",
+  "Cruiser Upper",
   "Crystal Run",
   "Distributor",
   "Exhibition Lower",
@@ -59,20 +43,34 @@
   "Fall Line",
   "Gateway",
   "Grand Return",
+  "Grannie Greene's",
   "Harry's Run",
   "Hot Shot",
+  "I'Dunno",
+  "Kia Ora",
   "Last Chance",
   "Lone Fir Centre",
+  "Lone Fir West",
   "Long Draw",
   "Lunch Time",
+  "Mid-Life Crisis",
+  "Munro Ridge Lower",
+  "Munro Ridge Upper",
+  "OSV",
+  "Out Of The Woods",
   "Quick Shot",
+  "Round-A-Bout",
   "Runaway Lane",
   "Saddle Up",
   "Second Growth",
   "Shiner",
   "Shortcut",
+  "Showboat",
   "Still Smokin'",
   "Sun Downer Lower",
+  "Sun Downer Upper",
+  "Sundance Lower",
+  "Sundance Upper",
   "Sunrise",
   "Telly Gram",
   "The Other Way",
@@ -117,12 +115,16 @@
   "Spin Cycle",
   "Sting",
   "Sunny Side",
+  "Tighten Yer Boots",
   "Toilet Bowl",
   "White Rabbit",
   "Chute Upper",
   "Green Door",
   "Kookamungas",
   "Offset",
+  "Terrain Park - Base Camp",
+  "Terrain Park - Basic Training",
+  "Terrain Park - Drop Zone",
   "Terrain Park - Flight School",
   "Chillway Glades",
   "Crystal Glades",
@@ -134,14 +136,12 @@
   "Cześć",
   "Fair Dinkum",
   "Hasta La Vista",
-  "Munro Ridge Lower",
   "PV X-Course",
   "Three Bears Lower",
   "5th Avenue",
   "Intimidator",
   "Lint Trap",
   "Roller Coaster",
-  "Tighten Yer Boots",
   "Tumble Dry",
   "Wringer",
   "Challenger",
@@ -150,7 +150,6 @@
   "In Tatters",
   "Static Cling",
   "7 Mile Road",
-  "Terrain Park - Drop Zone",
   "Bling Glades",
   "Bug Out Glades",
   "Bushwacker Glades",
@@ -171,12 +170,12 @@
    [
     "Top of the World",
     "2,080 m",
-    -6
+    -7
    ],
    [
     "Mid-mountain",
     "1,855 m",
-    -6
+    -5
    ],
    [
     "Top of Morrisey",
@@ -186,7 +185,7 @@
    [
     "Valley",
     "1,255 m",
-    -1
+    0
    ]
   ],
   "snow": [
@@ -200,73 +199,67 @@
    ],
    [
     "48 hr",
-    1
+    0
    ],
    [
     "7 days",
-    12
+    7
    ]
   ],
   "base": [
    [
     "Mid mountain",
-    82
+    80
    ],
    [
     "Alpine",
-    88
+    86
    ]
   ],
   "wind": [
    [
     "Top of the World",
     "2,080 m",
-    "S",
-    17
+    "SE",
+    38
    ],
    [
     "Sunburst Express, Tower 18",
     "1,715 m",
     "SSE",
-    8
+    11
    ],
    [
     "Morrisey Express, Tower 10",
     "1,494 m",
-    "E",
-    0
+    "NNE",
+    2
    ]
   ],
   "periods": [],
   "days": [
    [
-    "sunday",
-    "Sun and cloud",
-    -7,
-    -5
-   ],
-   [
-    "sunday night",
-    "Sun and cloud, chance of flurries",
-    -7,
-    -5
-   ],
-   [
     "monday",
     "Cloudy",
     -6,
-    -4
+    -5
+   ],
+   [
+    "monday night",
+    "Cloudy",
+    -5,
+    -5
    ],
    [
     "tuesday",
-    "Sun and cloud",
+    "Cloudy, chance of flurries",
     -5,
-    -3
+    -4
    ],
    [
     "wednesday",
     "Cloudy",
-    -6,
+    -5,
     -4
    ],
    [
@@ -274,6 +267,12 @@
     "Cloudy",
     -6,
     -4
+   ],
+   [
+    "friday",
+    "Cloudy",
+    -7,
+    -5
    ]
   ],
   "synopsis": "",
