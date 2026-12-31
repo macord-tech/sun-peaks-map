@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T16:58-07:00",
- "snowUpdated": "Dec 29, 4:47 pm",
+ "updated": "2026-12-30T17:09-07:00",
+ "snowUpdated": "Dec 30, 4:57 pm",
  "groomed": [],
  "open": [
   "5 Mile Lower",
@@ -37,9 +37,11 @@
   "Cruiser Lower",
   "Cruiser Upper",
   "Crystal Run",
+  "Cześć",
   "Distributor",
   "Exhibition Lower",
   "Exhibition Upper",
+  "Fair Dinkum",
   "Fall Line",
   "Gateway",
   "Grand Return",
@@ -75,11 +77,13 @@
   "Telly Gram",
   "The Other Way",
   "The Spine",
+  "Three Bears Lower",
   "Three Bears Upper",
   "Trans Canada",
   "West Bushwacker",
   "Westsyde",
   "Whyte's Ride",
+  "5th Avenue",
   "Agitator",
   "Back Door",
   "Black Line",
@@ -102,6 +106,7 @@
   "Inner Gil's",
   "Intimidator",
   "Juniper Ridge",
+  "Lint Trap",
   "Little Headwalls",
   "Main Face",
   "Mid Mountain",
@@ -118,54 +123,49 @@
   "Sunny Side",
   "Tighten Yer Boots",
   "Toilet Bowl",
+  "Tumble Dry",
   "White Rabbit",
+  "Wringer",
+  "Challenger",
   "Chute Upper",
   "Green Door",
+  "In Tatters",
   "Kookamungas",
   "Offset",
-  "Terrain Park - Base Camp",
+  "Static Cling",
+  "7 Mile Road",
   "Terrain Park - Basic Training",
-  "Terrain Park - Drop Zone",
   "Terrain Park - Flight School",
+  "Bling Glades",
   "Bug Out Glades",
+  "Bushwacker Glades",
+  "Cariboo Glades",
   "Chillway Glades",
+  "Coquihalla Glades",
+  "Cruiser Glades",
   "Crystal Glades",
+  "Grannie Greene's Glades",
   "Lonesome Fir Glades",
-  "Ralph's Reach Glades"
+  "Ralph's Reach Glades",
+  "Three Bears Glades"
  ],
  "closed": [
   "Home Instead",
-  "Cześć",
-  "Fair Dinkum",
   "Hasta La Vista",
   "PV X-Course",
-  "Three Bears Lower",
-  "5th Avenue",
-  "Lint Trap",
   "Roller Coaster",
-  "Tumble Dry",
-  "Wringer",
-  "Challenger",
   "Expo",
   "Freddy's",
-  "In Tatters",
-  "Static Cling",
-  "7 Mile Road",
-  "Bling Glades",
-  "Bushwacker Glades",
+  "Terrain Park - Base Camp",
+  "Terrain Park - Drop Zone",
   "Ca M'a Fait Plaisir Glades",
   "Cahilty Glades",
-  "Cariboo Glades",
-  "Coquihalla Glades",
-  "Cruiser Glades",
   "Cześć Glades",
-  "Grannie Greene's Glades",
-  "Hasta La Vista Glades",
-  "Three Bears Glades"
+  "Hasta La Vista Glades"
  ],
  "wx": {
   "icon": "🌨",
-  "summary": "Cloudy, flurries",
+  "summary": "Sun and cloud, snow",
   "temps": [
    [
     "Top of the World",
@@ -180,7 +180,7 @@
    [
     "Top of Morrisey",
     "1,675 m",
-    -4
+    -3
    ],
    [
     "Valley",
@@ -195,25 +195,25 @@
    ],
    [
     "24 hr",
-    12
+    9
    ],
    [
     "48 hr",
-    12
+    21
    ],
    [
     "7 days",
-    19
+    27
    ]
   ],
   "base": [
    [
     "Mid mountain",
-    90
+    96
    ],
    [
     "Alpine",
-    91
+    93
    ]
   ],
   "wind": [
@@ -221,46 +221,40 @@
     "Top of the World",
     "2,080 m",
     "SE",
-    31
+    18
    ],
    [
     "Sunburst Express, Tower 18",
     "1,715 m",
-    "SSE",
-    22
+    "SE",
+    10
    ],
    [
     "Morrisey Express, Tower 10",
     "1,494 m",
-    "NE",
-    3
+    "ENE",
+    2
    ]
   ],
   "periods": [],
   "days": [
    [
-    "tuesday",
-    "Cloudy, flurries",
-    -6,
-    -5
-   ],
-   [
-    "tuesday night",
-    "Cloudy, light snow",
-    -6,
-    -5
-   ],
-   [
     "wednesday",
-    "Cloudy, flurries",
-    -6,
-    -5
+    "Sun and cloud, snow",
+    -5,
+    -4
+   ],
+   [
+    "wednesday night",
+    "Cloudy, light snow",
+    -9,
+    -6
    ],
    [
     "thursday",
     "Sun and cloud",
     -9,
-    -7
+    -6
    ],
    [
     "friday",
@@ -270,9 +264,15 @@
    ],
    [
     "saturday",
-    "Cloudy, chance of snow",
+    "Mixed skies, chance of flurries",
     -12,
-    -10
+    -9
+   ],
+   [
+    "sunday",
+    "Sun and cloud, chance of snow",
+    -16,
+    -11
    ]
   ],
   "synopsis": "",
