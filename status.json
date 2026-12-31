@@ -1,12 +1,14 @@
 {
- "updated": "2026-12-31T13:59-07:00",
- "snowUpdated": "Dec 31, 1:46 pm",
- "groomed": [
+ "updated": "2026-12-31T16:55-07:00",
+ "snowUpdated": "Dec 31, 4:47 pm",
+ "groomed": [],
+ "open": [
   "5 Mile Lower",
   "5 Mile Upper",
   "Anticipation",
+  "Burfield Outrun",
   "Cahilty",
-  "Cowabunga",
+  "Connector",
   "Crystal Lane",
   "Downtown",
   "East Village Ski Way",
@@ -14,6 +16,7 @@
   "Home Run",
   "Homesteader Lower",
   "Homesteader Upper",
+  "Main Village",
   "Moonbeam",
   "Mt. Morrisey Connector",
   "Orient Return",
@@ -21,38 +24,9 @@
   "Sunbeam",
   "The Sticks",
   "Alley",
-  "Blazer",
-  "Crystal Run",
-  "Distributor",
-  "Exhibition Lower",
-  "Exhibition Upper",
-  "Grand Return",
-  "Grannie Greene's",
-  "Lone Fir Centre",
-  "Munro Ridge Upper",
-  "OSV",
-  "Round-A-Bout",
-  "Second Growth",
-  "Shortcut",
-  "Showboat",
-  "Still Smokin'",
-  "Sun Downer Lower",
-  "Sun Downer Upper",
-  "Sundance Lower",
-  "Sundance Upper",
-  "Trans Canada",
-  "Westsyde",
-  "Sting",
-  "Terrain Park - Base Camp",
-  "Terrain Park - Basic Training",
-  "Terrain Park - Flight School"
- ],
- "open": [
-  "Burfield Outrun",
-  "Connector",
-  "Main Village",
   "Ausfahrt",
   "Back In Time",
+  "Blazer",
   "Blue Line",
   "C.C. Riders",
   "Ça M'a Fait Plaisir",
@@ -61,33 +35,53 @@
   "Chute Lower",
   "Cruiser Lower",
   "Cruiser Upper",
+  "Crystal Run",
   "Cześć",
+  "Distributor",
+  "Exhibition Lower",
+  "Exhibition Upper",
   "Fair Dinkum",
   "Fall Line",
   "Gateway",
+  "Grand Return",
+  "Grannie Greene's",
   "Harry's Run",
   "Hasta La Vista",
   "Hot Shot",
   "I'Dunno",
   "Kia Ora",
   "Last Chance",
+  "Lone Fir Centre",
   "Lone Fir West",
   "Long Draw",
   "Lunch Time",
   "Mid-Life Crisis",
   "Munro Ridge Lower",
+  "Munro Ridge Upper",
+  "OSV",
   "Out Of The Woods",
   "Quick Shot",
+  "Round-A-Bout",
   "Runaway Lane",
   "Saddle Up",
+  "Second Growth",
   "Shiner",
+  "Shortcut",
+  "Showboat",
+  "Still Smokin'",
+  "Sun Downer Lower",
+  "Sun Downer Upper",
+  "Sundance Lower",
+  "Sundance Upper",
   "Sunrise",
   "Telly Gram",
   "The Other Way",
   "The Spine",
   "Three Bears Lower",
   "Three Bears Upper",
+  "Trans Canada",
   "West Bushwacker",
+  "Westsyde",
   "Whyte's Ride",
   "5th Avenue",
   "Agitator",
@@ -126,6 +120,7 @@
   "Skunk",
   "Spillway",
   "Spin Cycle",
+  "Sting",
   "Sunny Side",
   "Tighten Yer Boots",
   "Toilet Bowl",
@@ -141,6 +136,9 @@
   "Offset",
   "Static Cling",
   "7 Mile Road",
+  "Terrain Park - Base Camp",
+  "Terrain Park - Basic Training",
+  "Terrain Park - Flight School",
   "Bling Glades",
   "Bug Out Glades",
   "Bushwacker Glades",
@@ -155,6 +153,7 @@
   "Three Bears Glades"
  ],
  "closed": [
+  "Cowabunga",
   "Home Instead",
   "PV X-Course",
   "Freddy's",
@@ -171,7 +170,7 @@
    [
     "Top of the World",
     "2,080 m",
-    -6
+    -7
    ],
    [
     "Mid-mountain",
@@ -181,18 +180,18 @@
    [
     "Top of Morrisey",
     "1,675 m",
-    -3
+    -5
    ],
    [
     "Valley",
     "1,255 m",
-    -1
+    -2
    ]
   ],
   "snow": [
    [
     "New*",
-    10
+    0
    ],
    [
     "24 hr",
@@ -204,7 +203,7 @@
    ],
    [
     "7 days",
-    33
+    32
    ]
   ],
   "base": [
@@ -214,27 +213,27 @@
    ],
    [
     "Alpine",
-    101
+    102
    ]
   ],
   "wind": [
    [
     "Top of the World",
     "2,080 m",
-    "ESE",
-    7
+    "SSE",
+    3
    ],
    [
     "Sunburst Express, Tower 18",
     "1,715 m",
-    "SE",
-    6
+    "SSE",
+    7
    ],
    [
     "Morrisey Express, Tower 10",
     "1,494 m",
-    "ENE",
-    1
+    "NE",
+    2
    ]
   ],
   "periods": [],
